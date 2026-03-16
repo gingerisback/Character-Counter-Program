@@ -1,0 +1,147 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: sans-serif;   
+        background: rgb(12, 12, 84);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .card {
+        background: rgb(66, 18, 199);
+        border-radius: 10px;
+        padding: 32px;
+        transition: all 0.3s ease;
+        border: 2px solid rgb(226, 187, 187);
+    }
+
+    .card:hover {
+        box-shadow: 0 10px 25px rgb(156, 128, 128);
+        transform: translateY(-3px);
+    }
+
+    .card-header {
+        margin-bottom: 26px;
+    }
+
+    h1 {
+        font-family: sans-serif;
+        color: white;
+        font-weight: bold;
+        font-size: 2.5rem;
+    }
+
+    .sub {
+        margin-top: 10px;
+        font-weight: bold;
+        color: yellow;
+        font-size: 18px;
+    }
+
+    .input {
+        width: 100%;
+        min-height: 200px;
+        border-radius: 4px;
+        padding: 4px;
+        margin-bottom: 15px;
+        background: rgb(32, 17, 80);
+        border: 2px solid rgb(78, 78, 175);
+        font-size: 18px;
+        color: white;
+        font-weight: bold;
+        transition: all 0.3 ease;
+    }
+
+    .input:focus {
+        outline: none;
+        border: 2px solid rgb(41, 41, 194);
+    }
+
+    .input::placeholder {
+        color: rgb(255, 236, 236);
+    }
+
+    .counter {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .info {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .currentCounting, .separte, .maxLimit {
+        color: white;
+        font-size: 22px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .progress {
+        width: 100%;
+        height: 8px;
+        background: rgb(155, 71, 130);
+        border-radius: 8px;
+    }
+
+    .progressFilled {
+        width: 0%;
+        height: 100%;
+        background: linear-gradient(90deg, rgb(188, 55, 128), rgb(224, 19, 138));
+        border-radius: 8px;
+        transition: all 0.3 ease;
+    }
+
+    .currentCounting.danger {
+        color: red;
+    }
+
+    .currentCounting.warning {
+        color: yellow;
+    }
+
+    .progressFilled.danger {
+        background: red;
+    }
+
+    .progressFilled.warning {
+        background: yellow;
+    }
+
+.danger-popup {
+  display: none; 
+  color: red;
+  font-weight: bold;
+  margin-top: 5px;
+  font-size: 16px;
+  text-align: center;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0px); }
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+  100% { transform: translateX(0px); }
+}
+
+.shake {
+  animation: shake 0.3s;
+}
